@@ -1,0 +1,55 @@
+<wpml-config>
+    <language-switcher-settings>
+        <key name="statics">
+            <key name="footer-logo" action="translate">
+                <key name="value" />
+            </key>
+        </key>
+    </language-switcher-settings>
+    
+    <gutenberg-blocks>
+        <gutenberg-block type="core/paragraph" translate="1">
+            <xpath>//p</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="core/heading" translate="1">
+            <xpath>//h1 | //h2 | //h3 | //h4 | //h5 | //h6</xpath>
+        </gutenberg-block>
+        <gutenberg-block type="core/list" translate="1">
+            <xpath>//ul | //ol</xpath>
+        </gutenberg-block>
+    </gutenberg-blocks>
+    
+    <shortcodes>
+        <shortcode>
+            <tag>petpal_contact_form</tag>
+            <attributes>
+                <attribute>title</attribute>
+                <attribute>description</attribute>
+            </attributes>
+        </shortcode>
+    </shortcodes>
+    
+    <taxonomies>
+        <taxonomy translate="1">category</taxonomy>
+        <taxonomy translate="1">post_tag</taxonomy>
+        <taxonomy translate="1">product_cat</taxonomy>
+        <taxonomy translate="1">product_tag</taxonomy>
+        <taxonomy translate="1">pet_category</taxonomy>
+    </taxonomies>
+    
+    <post-meta-keys>
+        <key name="_cmb_pet_sex" translate="1" />
+        <key name="_cmb_pet_location" translate="1" />
+        <key name="_cmb_pet_origin" translate="1" />
+    </post-meta-keys>
+    
+    <admin-texts>
+        <key name="redux_demo">
+            <key name="pet_title" />
+            <key name="home_text" />
+            <key name="pet_sex_text" />
+            <key name="pet_origin_text" />
+            <key name="pet_sidebar_button" />
+        </key>
+    </admin-texts>
+</wpml-config>
